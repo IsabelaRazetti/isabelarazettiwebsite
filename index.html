@@ -2,14 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Isabela Razetti — Staff Product Designer</title>
-<meta name="description" content="Isabela Razetti — Staff Product Designer. Design systems, product strategy and cross-functional leadership for B2B, SaaS and developer products.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;900&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#F2ECE2}
 a{color:#1F1B16}a:hover{color:#B83D17}
@@ -18,11 +14,107 @@ a{color:#1F1B16}a:hover{color:#B83D17}
 .nav a{transition:opacity .3s}.nav a:hover{opacity:.6;color:#1F1B16}
 @keyframes spin{to{transform:rotate(360deg)}}
 .badge{animation:spin 18s linear infinite}
-</style>
-<style>
-html{scroll-behavior:smooth}
-.rp-it .ck{display:none}.rp-it.sel .ck{display:block}
-@media (max-width:640px){header.nav{padding:20px!important} header.nav nav{gap:16px!important}}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 32px}
+.wcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#1F1B16}
+.wcov{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;margin-bottom:14px}
+.wimg{display:block;width:100%;height:auto;border-radius:8px}
+.wmeta{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5E554A}
+.wt{font-weight:600;font-size:clamp(32px,3.4vw,52px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase;transition:color .3s cubic-bezier(.4,0,.2,1)}
+.wcard:hover .wt{color:#B83D17}
+@media (max-width:800px){.wgrid{grid-template-columns:1fr;gap:56px}}
+.wmo{position:absolute;left:7%;top:8%;width:86%}
+.wmo>div,.wmo>.wimg{box-shadow:0 2px 6px rgba(31,27,22,.06),0 20px 50px rgba(31,27,22,.16)!important}
+.wcov-ep .fan{position:absolute;inset:0;aspect-ratio:auto;border-radius:0}
+.wcov-ep .fp{left:36%;width:28%;top:8%}
+.wcard:hover .wmo{transform:translateY(-2%)}
+.wmo{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+/* motions from each case study */
+@keyframes rg-cursor{0.000%{left:48.472%;top:71.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}11.429%{left:48.472%;top:71.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}17.143%{left:55.556%;top:34.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}32.857%{left:55.556%;top:34.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}37.857%{left:48.611%;top:44.222%;animation-timing-function:cubic-bezier(.65,0,.35,1);}48.571%{left:48.611%;top:44.222%;animation-timing-function:cubic-bezier(.65,0,.35,1);}52.143%{left:66.667%;top:54.444%;animation-timing-function:cubic-bezier(.65,0,.35,1);}53.571%{left:66.667%;top:54.444%;animation-timing-function:cubic-bezier(.65,0,.35,1);}58.571%{left:35.764%;top:59.556%;animation-timing-function:cubic-bezier(.65,0,.35,1);}60.000%{left:35.764%;top:59.556%;animation-timing-function:cubic-bezier(.65,0,.35,1);}65.714%{left:66.458%;top:65.333%;animation-timing-function:cubic-bezier(.65,0,.35,1);}67.857%{left:66.458%;top:65.333%;animation-timing-function:cubic-bezier(.65,0,.35,1);}75.714%{left:26.528%;top:66.444%;animation-timing-function:cubic-bezier(.65,0,.35,1);}95.000%{left:26.528%;top:66.444%;animation-timing-function:cubic-bezier(.65,0,.35,1);}99.286%{left:48.472%;top:71.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}100.000%{left:48.472%;top:71.667%;animation-timing-function:cubic-bezier(.65,0,.35,1);}}
+@keyframes rg-scrim{0.000%{opacity:0;}10.357%{opacity:0;}12.500%{opacity:1;}66.786%{opacity:1;}68.929%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-mfilled{0.000%{opacity:0;}59.857%{opacity:0;}60.143%{opacity:1;}68.929%{opacity:1;}69.286%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-badge{0.000%{opacity:0;}16.786%{opacity:0;}17.857%{opacity:1;}32.143%{opacity:1;}33.214%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-focus{0.000%{opacity:0;}38.429%{opacity:0;}38.929%{opacity:1;}52.500%{opacity:1;}53.000%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-f5{0.000%{opacity:0;}67.857%{opacity:0;}70.000%{opacity:1;}95.714%{opacity:1;}98.571%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-row{0.000%{opacity:0;}70.714%{opacity:0;}72.857%{opacity:1;}82.857%{opacity:1;}88.571%{opacity:0;}100.000%{opacity:0;}}
+@keyframes rg-modal{0.000%{opacity:0;transform:translateY(1cqw) scale(.96);}10.357%{opacity:0;transform:translateY(1cqw) scale(.96);animation-timing-function:cubic-bezier(.2,.8,.2,1);}12.857%{opacity:1;transform:none;}66.786%{opacity:1;transform:none;animation-timing-function:ease-in;}68.571%{opacity:0;transform:scale(.98);}100.000%{opacity:0;transform:translateY(1cqw) scale(.96);}}
+@keyframes rg-pop{0.000%{opacity:0;transform:translateY(.6cqw) scale(.97);}17.857%{opacity:0;transform:translateY(.6cqw) scale(.97);animation-timing-function:cubic-bezier(.2,.8,.2,1);}19.643%{opacity:1;transform:none;}31.786%{opacity:1;transform:none;}33.214%{opacity:0;transform:translateY(.3cqw) scale(.99);}100.000%{opacity:0;transform:translateY(.6cqw) scale(.97);}}
+@keyframes rg-list{0.000%{opacity:0;transform:translateY(-.5cqw);}53.214%{opacity:0;transform:translateY(-.5cqw);animation-timing-function:cubic-bezier(.2,.8,.2,1);}54.643%{opacity:1;transform:none;}59.286%{opacity:1;transform:none;}60.000%{opacity:0;transform:none;}100.000%{opacity:0;transform:translateY(-.5cqw);}}
+@keyframes rg-type{0.000%{opacity:0;clip-path:inset(0 100% 0 0);}39.286%{opacity:0;clip-path:inset(0 100% 0 0);}39.643%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(26,end);}47.857%{opacity:1;clip-path:inset(0 0 0 0);}60.071%{opacity:1;clip-path:inset(0 0 0 0);}60.143%{opacity:0;clip-path:inset(0 0 0 0);}100.000%{opacity:0;clip-path:inset(0 0 0 0);}}
+@keyframes rg-ring{0.000%{opacity:0;transform:translate(-50%,-50%) scale(.2);}9.993%{opacity:0;transform:translate(-50%,-50%) scale(.2);}10.000%{opacity:.55;transform:translate(-50%,-50%) scale(.2);animation-timing-function:ease-out;}12.714%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}38.564%{opacity:0;transform:translate(-50%,-50%) scale(.2);}38.571%{opacity:.55;transform:translate(-50%,-50%) scale(.2);animation-timing-function:ease-out;}41.286%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}52.850%{opacity:0;transform:translate(-50%,-50%) scale(.2);}52.857%{opacity:.55;transform:translate(-50%,-50%) scale(.2);animation-timing-function:ease-out;}55.571%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}59.279%{opacity:0;transform:translate(-50%,-50%) scale(.2);}59.286%{opacity:.55;transform:translate(-50%,-50%) scale(.2);animation-timing-function:ease-out;}62.000%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}66.421%{opacity:0;transform:translate(-50%,-50%) scale(.2);}66.429%{opacity:.55;transform:translate(-50%,-50%) scale(.2);animation-timing-function:ease-out;}69.143%{opacity:0;transform:translate(-50%,-50%) scale(1.6);}100.000%{opacity:0;transform:translate(-50%,-50%) scale(.2);}}
+@keyframes rg-press{0.000%{transform:scale(1);}9.429%{transform:scale(1);}10.000%{transform:scale(.82);}10.857%{transform:scale(1);}38.000%{transform:scale(1);}38.571%{transform:scale(.82);}39.429%{transform:scale(1);}52.286%{transform:scale(1);}52.857%{transform:scale(.82);}53.714%{transform:scale(1);}58.714%{transform:scale(1);}59.286%{transform:scale(.82);}60.143%{transform:scale(1);}65.857%{transform:scale(1);}66.429%{transform:scale(.82);}67.286%{transform:scale(1);}100.000%{transform:scale(1);}}
+@keyframes rg-zoom{0.000%{transform:scale(1);animation-timing-function:cubic-bezier(.65,0,.35,1)}12.500%{transform:scale(1);animation-timing-function:cubic-bezier(.65,0,.35,1)}16.500%{transform:scale(1.16);animation-timing-function:cubic-bezier(.65,0,.35,1)}64.500%{transform:scale(1.16);animation-timing-function:cubic-bezier(.65,0,.35,1)}69.000%{transform:scale(1);animation-timing-function:cubic-bezier(.65,0,.35,1)}100.000%{transform:scale(1);animation-timing-function:cubic-bezier(.65,0,.35,1)}}
+.rg-stage{position:absolute;inset:0;transform-origin:50% 47%;animation:rg-zoom 14s infinite both}
+.rg{position:relative;aspect-ratio:1440/900;container-type:inline-size;overflow:hidden;border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(31,27,22,.08),0 12px 32px rgba(31,27,22,.10)}
+.rg img.rg-f{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rg .f5{opacity:0}
+.rg-scrim{position:absolute;inset:0;background:rgba(18,28,45,.36);opacity:1}
+.rg-modal{position:absolute;left:28.889%;top:29.111%;width:42.222%;height:41.778%;border-radius:.56cqw;overflow:hidden;box-shadow:0 .3cqw .8cqw rgba(18,28,45,.12),0 1.4cqw 3cqw rgba(18,28,45,.18);transform-origin:50% 40%;opacity:1}
+.rg-modal img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rg-modal .mfilled{opacity:1}
+.rg-focus{position:absolute;left:31.042%;top:42.111%;width:37.917%;height:4.222%;border-radius:.3cqw;box-shadow:0 0 0 .1cqw #0263E0,0 0 0 .3cqw rgba(2,99,224,.2);opacity:0}
+.rg-typed{position:absolute;left:31.99%;top:42.889%;height:2.667%;display:flex;align-items:center;font-family:Inter,system-ui,sans-serif;font-size:.975cqw;color:#121C2D;white-space:nowrap;opacity:0}
+.rg-list{position:absolute;left:31.042%;top:56.889%;width:37.778%;height:29.556%;border-radius:.3cqw;overflow:hidden;box-shadow:0 .2cqw .6cqw rgba(18,28,45,.12),0 .8cqw 2cqw rgba(18,28,45,.14);opacity:0}
+.rg-list img{display:block;width:100%;height:100%}
+.rg-badge{position:absolute;left:52.99%;top:32.78%;width:7.01%;height:2.89%;border-radius:.3cqw;box-shadow:0 0 0 .14cqw rgba(2,99,224,.6);background:rgba(2,99,224,.06);opacity:1}
+.rg-pop{position:absolute;left:42.99%;top:36.9%;width:27.01%;box-sizing:border-box;padding:2cqw 2.2cqw;background:#fff;border-radius:.6cqw;box-shadow:0 .2cqw .5cqw rgba(18,28,45,.10),0 1cqw 2.4cqw rgba(18,28,45,.16);font-family:Inter,system-ui,sans-serif;color:#121C2D;transform-origin:50% 0;opacity:1}
+.rg-pop::before{content:"";position:absolute;top:-.5cqw;left:50%;width:1cqw;height:1cqw;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:.15cqw}
+.rg-pop b{display:block;font-size:1.12cqw;font-weight:600;margin-bottom:.6cqw}
+.rg-pop p{margin:0;font-size:1.02cqw;line-height:1.6}
+.rg-pop span{color:#0263E0}
+.rg-row{position:absolute;left:19.24%;top:63.56%;width:78.19%;height:8%;background:rgba(2,99,224,.08);opacity:0}
+.rg-cursor{position:absolute;left:55.56%;top:34.67%;width:1.5cqw;z-index:3;pointer-events:none}
+.rg-cursor svg{display:block;width:100%;height:auto;transform-origin:10% 5%}
+.rg-ring{position:absolute;left:10%;top:5%;width:2.6cqw;height:2.6cqw;border-radius:50%;background:#0263E0;opacity:0}
+.rg .f5{animation:rg-f5 14s infinite both}.rg-scrim{animation:rg-scrim 14s infinite both}.rg-modal{animation:rg-modal 14s infinite both}.rg-modal .mfilled{animation:rg-mfilled 14s infinite both}
+.rg-focus{animation:rg-focus 14s infinite both}.rg-typed{animation:rg-type 14s infinite both}.rg-list{animation:rg-list 14s infinite both}.rg-badge{animation:rg-badge 14s infinite both}.rg-pop{animation:rg-pop 14s infinite both}
+.rg-row{animation:rg-row 14s infinite both}.rg-cursor{animation:rg-cursor 14s infinite both}.rg-cursor svg{animation:rg-press 14s infinite both}.rg-ring{animation:rg-ring 14s infinite both}
+.fan{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:radial-gradient(120% 90% at 20% 10%,#FCE5D6 0%,rgba(252,229,214,0) 60%),radial-gradient(90% 80% at 90% 100%,#F1EFF8 0%,rgba(241,239,248,0) 60%),linear-gradient(160deg,#F6E7DA 0%,#EADCCB 100%);container-type:inline-size}
+.fp{position:absolute;left:37%;top:7%;width:26%;aspect-ratio:390/844;border-radius:3.4cqw;border:.55cqw solid #FFFFFF;overflow:hidden;background:#FDFBF7;box-shadow:0 2px 6px rgba(31,27,22,.06),0 30px 70px rgba(31,27,22,.2)}
+.fp img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.fp>img:not(.s0),.fp .rvw{opacity:0}
+.fp .rvw{position:absolute;inset:0;overflow:hidden;background:#FDFBF7}
+.fp .rvw .tall{position:absolute;left:0;top:0;width:100%;height:auto;inset:auto}
+.fp .rvw .tabov{position:absolute;left:0;right:0;bottom:0;top:auto;width:100%;height:auto;inset:auto 0 0 0;border-top:1px solid #EFEBE4}
+.cur{position:absolute;left:70%;top:60%;width:7%;z-index:5;opacity:0;pointer-events:none}
+.cur svg{display:block;width:100%;height:auto;transform-origin:10% 5%;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.28)) drop-shadow(0 3px 6px rgba(0,0,0,.16))}
+.cur .rip{position:absolute;left:10%;top:5%;width:170%;aspect-ratio:1;border-radius:50%;background:#B83D17;opacity:0}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes q1{0%,19.752%{opacity:0;transform:translateX(14%)}21.981%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes q2{0%,25.325%{opacity:0}28.669%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes esc5{0%,40.929%{transform:none}46.502%,100%{transform:translateY(-10.59%)}}
+@keyframes q5{0%,35.356%{opacity:0}37.585%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes q6{0%,52.074%{opacity:0;transform:translateX(14%)}54.303%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes q7{0%,59.876%{opacity:0}60.991%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes q8{0%,66.563%{opacity:0}67.678%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes esc9{0%,77.709%{transform:none}85.511%,100%{transform:translateY(-45.37%)}}
+@keyframes q9{0%,73.251%{opacity:0;transform:translateX(14%)}75.48%,97.214%{opacity:1;transform:none}97.3%,100%{opacity:0;transform:none}}
+@keyframes q10{0%,91.084%{opacity:0;transform:translateX(14%)}92.755%,97.214%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes cpos{0%,10.5%{left:70%;top:60%;opacity:0}13.065%{left:70%;top:60%;opacity:1}17.523%{left:50%;top:88%;opacity:1}18.638%{left:50%;top:88%;opacity:1}30.898%{left:50%;top:81%;opacity:1}33.127%{left:50%;top:81%;opacity:1}38.7%{left:72%;top:60%;opacity:1}47.616%{left:50%;top:83%;opacity:1}49.845%{left:50%;top:83%;opacity:1}55.418%{left:27%;top:24%;opacity:1}57.647%{left:27%;top:24%;opacity:1}62.105%{left:73%;top:67%;opacity:1}64.334%{left:73%;top:67%;opacity:1}71.022%{left:72%;top:55%;opacity:1}85.511%{left:72%;top:55%;opacity:1}87.294%{left:50%;top:82%;opacity:1}88.854%{left:50%;top:82%;opacity:1}94.427%{left:50%;top:82%;opacity:0}100%{left:50%;top:82%;opacity:0}}
+@keyframes ctap{0%{transform:scale(1)}17.858%{transform:scale(1)}18.638%{transform:scale(.82)}19.418%{transform:scale(1)}32.347%{transform:scale(1)}33.127%{transform:scale(.82)}33.907%{transform:scale(1)}49.065%{transform:scale(1)}49.845%{transform:scale(.82)}50.625%{transform:scale(1)}56.867%{transform:scale(1)}57.647%{transform:scale(.82)}58.427%{transform:scale(1)}63.554%{transform:scale(1)}64.334%{transform:scale(.82)}65.115%{transform:scale(1)}88.074%{transform:scale(1)}88.854%{transform:scale(.82)}89.635%{transform:scale(1)}100%{transform:scale(1)}}
+@keyframes crip{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}18.626%{opacity:0;transform:translate(-50%,-50%) scale(.2)}18.638%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}20.867%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}33.115%{opacity:0;transform:translate(-50%,-50%) scale(.2)}33.127%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}35.356%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}49.834%{opacity:0;transform:translate(-50%,-50%) scale(.2)}49.845%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}52.074%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}57.635%{opacity:0;transform:translate(-50%,-50%) scale(.2)}57.647%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}59.876%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}64.323%{opacity:0;transform:translate(-50%,-50%) scale(.2)}64.334%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}66.563%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}88.843%{opacity:0;transform:translate(-50%,-50%) scale(.2)}88.854%{opacity:.4;transform:translate(-50%,-50%) scale(.2)}91.084%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}100%{opacity:0}}
+@media (prefers-reduced-motion: no-preference){
+.fp{animation:rise 1.3s cubic-bezier(.2,.7,.2,1) .5s both}
+.fp .s1{animation:q1 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .s2{animation:q2 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .t5{animation:esc5 32.3s cubic-bezier(.45,0,.25,1) 2s infinite both}
+.fp .s5{animation:q5 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .s6{animation:q6 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .s7{animation:q7 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .s8{animation:q8 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .t9{animation:esc9 32.3s cubic-bezier(.45,0,.25,1) 2s infinite both}
+.fp .s9{animation:q9 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .s10{animation:q10 32.3s cubic-bezier(.3,.7,.2,1) 2s infinite both}
+.fp .cur{animation:cpos 32.3s cubic-bezier(.45,0,.25,1) 2s infinite both}
+.fp .cur svg{animation:ctap 32.3s linear 2s infinite both}
+.fp .cur .rip{animation:crip 32.3s linear 2s infinite both}
+}
+@supports (animation-timeline: view()){
+  /* motions start only once they are on screen */
+  @property --vis{syntax:'<integer>';inherits:true;initial-value:1}
+  @keyframes vis{0%,15%{--vis:0}16%,100%{--vis:1}}
+  .wcov{animation:vis linear both;animation-timeline:view()}
+  @container style(--vis: 0){.wcov *{animation-play-state:paused!important}}
+}
 </style>
 </head>
 <body>
@@ -49,10 +141,10 @@ html{scroll-behavior:smooth}
 <main id="top">
 
   <!-- Hero -->
-  <section style="min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 140px 32px; box-sizing: border-box; text-align: center">
+  <section style="min-height: min(100vh, 900px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 140px 32px; box-sizing: border-box; text-align: center">
     <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">Staff Product Designer · 10 years · B2B, SaaS &amp; dev tools</p>
     <h1 style="margin: 0; max-width: 1000px; font-weight: 600; font-size: clamp(40px, 5.2vw, 84px); line-height: 0.98; letter-spacing: -0.035em; text-wrap: balance">I turn messy problems into <span style="color: #B83D17">systems</span> other people can build on.</h1>
-    <p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.55; color: #3A332B">Design systems, product strategy, hands-on design and cross-functional leadership — for problems that cut across teams and products.</p>
+    <p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.55; color: #3A332B">Design systems, product strategy and cross-functional leadership — for problems that cut across many teams.</p>
   </section>
 
   <!-- Metrics -->
@@ -66,21 +158,46 @@ html{scroll-behavior:smooth}
   </section>
 
   <!-- Selected work -->
-  <section id="work" style="display: flex; flex-direction: column; align-items: center; gap: 32px; padding: 80px 32px 160px; text-align: center">
-    <h2 style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">Selected work</h2>
-
-    <a class="work-item" href="twilio.html" style="text-decoration: none; color: #1F1B16; display: flex; flex-direction: column; align-items: center; gap: 8px">
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">01 · 2022–2026 · Data residency · 1 Year Project </span>
-      <span class="t" style="font-weight: 600; font-size: clamp(56px, 8vw, 200px); line-height: 0.9; letter-spacing: -0.03em; text-transform: uppercase">Twilio</span>
-    </a>
-    <a class="work-item" href="simply-business.html" style="text-decoration: none; color: #1F1B16; display: flex; flex-direction: column; align-items: center; gap: 8px">
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">02 · 2019–2022 · Case management 0 → 1</span>
-      <span class="t" style="font-weight: 600; font-size: clamp(56px, 8vw, 200px); line-height: 0.9; letter-spacing: -0.03em; text-transform: uppercase">Simply Business</span>
-    </a>
-    <a class="work-item" href="concrete.html" style="text-decoration: none; color: #1F1B16; display: flex; flex-direction: column; align-items: center; gap: 8px">
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">03 · 2018–2019 · Task management system 0 → 1</span>
-      <span class="t" style="font-weight: 600; font-size: clamp(56px, 8vw, 200px); line-height: 0.9; letter-spacing: -0.03em; text-transform: uppercase">Concrete</span>
-    </a>
+  <section id="work" style="max-width: 1240px; margin: 0 auto; padding: 80px 32px 160px; box-sizing: border-box">
+    <h2 style="margin: 0 0 40px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: #5E554A">Selected work</h2>
+    <div class="wgrid">
+      <a class="wcard" href="twilio.html">
+        <div class="wcov" style="background: #E6DED2"><div class="wmo"><div class="rg" role="img" aria-label="Animated walkthrough: opening the Create Messaging Service modal over the Messaging Services page, hovering the Ireland (IE1) regional badge to see where the data lives, filling in the form and the new service appearing in the list">
+        <div class="rg-stage">
+        <img class="rg-f f0" src="assets/fa7757e50d0b0894ceaf3d75698ca3bd.png" alt="" aria-hidden="true">
+        <img class="rg-f f5" src="assets/e5ddf52398fc57dcf9a90c143dce65d1.png" alt="" aria-hidden="true">
+        <div class="rg-row" aria-hidden="true"></div>
+        <div class="rg-scrim" aria-hidden="true"></div>
+        <div class="rg-modal" aria-hidden="true"><img src="assets/882b605e8de38c51059eb42f87b39286.png" alt=""><img class="mfilled" src="assets/54b74c43a8ec68f99372fa6e8434590f.png" alt=""></div>
+        <div class="rg-focus" aria-hidden="true"></div>
+        <div class="rg-typed" aria-hidden="true">My first messaging service</div>
+        <div class="rg-list" aria-hidden="true"><img src="assets/f75760ee55e0917623213927e7a7ca9e.png" alt=""></div>
+        <div class="rg-badge" aria-hidden="true"></div>
+        <div class="rg-pop" aria-hidden="true"><b>Regional</b><p>My first messaging service is operating in the Ireland (IE1) region. <span>Learn more about Data Residency.</span></p></div>
+        <div class="rg-cursor" aria-hidden="true"><div class="rg-ring"></div><svg style="filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.28)) drop-shadow(0 3px 6px rgba(0,0,0,.16))" viewBox="4 2 18 21.6" fill="none"><path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.85a.5.5 0 0 0-.85.36Z" fill="#16151F" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"></path></svg></div>
+        </div>
+      </div></div></div>
+        <div class="wmeta">01 · 2025–2026 · Data residency</div>
+        <div class="wt">Twilio</div>
+      </a>
+      <a class="wcard" href="mis-palabras.html">
+        <div class="wcov wcov-ep"><div class="fan" role="img" aria-label="A short animation of the editor journey: from the welcome screen to creating an account, then adding a resource with AI: choosing Emergency, pasting a link, the AI analysing it, reviewing and completing the proposal, and publishing it.">
+      <div class="fp"><img class="s0" src="assets/2f8ebbbb5182d74c022072820c31ecca.webp" alt=""><img class="s1" src="assets/3f16b997296d5de3f4381b1486cf70a7.webp" alt=""><img class="s2" src="assets/c5d1a602eff46a37591c1d087df63f90.webp" alt=""><div class="s5 rvw"><img class="tall t5" src="assets/5a33fa573511e1e4bab242ee26a8a302.webp" alt=""><img class="tabov" src="assets/7b9dca1c8ba9db5491635aefab45860d.webp" alt=""></div><img class="s6" src="assets/1c2fefa8864b25af8452f603829b6671.webp" alt=""><img class="s7" src="assets/8310eb8fe37807951bee53de453b1f94.webp" alt=""><img class="s8" src="assets/830f04ad95a9620413da81cabbdd19d8.webp" alt=""><div class="s9 rvw"><img class="tall t9" src="assets/b154c65bd69b85d169a4f72cab2b7ac9.webp" alt=""><img class="tabov" src="assets/7b9dca1c8ba9db5491635aefab45860d.webp" alt=""></div><img class="s10" src="assets/45b84959312bf8b24d7c44a26f8c2140.webp" alt=""><div class="cur"><div class="rip"></div><svg viewBox="4 2 18 21.6" aria-hidden="true"><path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.85a.5.5 0 0 0-.85.36Z" fill="#16151F" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"></path></svg></div></div>
+    </div></div>
+        <div class="wmeta">02 · 2026 · Personal project · AI</div>
+        <div class="wt">Mis palabras</div>
+      </a>
+      <a class="wcard" href="simply-business.html">
+        <div class="wcov" style="background: #DEDFE8"><div class="wmo"><img class="wimg" src="assets/3634a3e2c7b48e9368437594910d3ed7.png" alt="A consultant on a call with Marina Madrigal, with her details, documents and an email draft"></div></div>
+        <div class="wmeta">03 · 2019–2022 · Case management 0 → 1</div>
+        <div class="wt">Simply Business</div>
+      </a>
+      <a class="wcard" href="concrete.html">
+        <div class="wcov" style="background: #E1E5E8"><div class="wmo"><img class="wimg" src="assets/630c779142336960c0a70a932970ebab.jpg" alt="Concrete task overview with task cards and their progress"></div></div>
+        <div class="wmeta">04 · 2018–2019 · Task management 0 → 1</div>
+        <div class="wt">Concrete</div>
+      </a>
+    </div>
   </section>
 
   <!-- How I work -->
@@ -112,14 +229,14 @@ html{scroll-behavior:smooth}
     <h3 style="margin: 0 0 32px; font-size: 14px; font-weight: 500; letter-spacing: 0.025em; color: #5E554A">About</h3>
     <p style="margin: 0 0 32px; font-weight: 600; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance">There’s more to my story than design.</p>
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 8px 0 48px">
-      <img loading="lazy" decoding="async" src="assets/addd7c16.jpg" alt="Isabela Razetti smiling, resting her chin on her hand" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
-      <img loading="lazy" decoding="async" src="assets/7f125bc3.jpg" alt="Isabela on stage with a group of stand-up comedians at the end of a show" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
-      <img loading="lazy" decoding="async" src="assets/bb00a94a.jpg" alt="Isabela with her husband and their two sons in a park" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
+      <img src="assets/addd7c165311c4a7f005479b761e48b2.jpg" alt="Isabela Razetti smiling, resting her chin on her hand" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
+      <img src="assets/7f125bc34ab939e52426ec7f12621c0b.jpg" alt="Isabela on stage with a group of stand-up comedians at the end of a show" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
+      <img src="assets/bb00a94a94169371f529cc91b40a7e70.jpg" alt="Isabela with her husband and their two sons in a park" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px">
     </div>
     <div style="display: flex; flex-direction: column; gap: 24px; font-size: 18px; line-height: 1.625">
       <p style="margin: 0">I’ve lived with epilepsy since I was 15. This experience has shaped my resilience, courage and perspective on life. Something that could have held me back has taught me so much about my own strength and what I’m capable of achieving.</p>
       <p style="margin: 0">This experience has also shaped the way I connect with people at work. At Twilio, I naturally became someone people could turn to when they felt stuck, overwhelmed or needed support with their career development. I genuinely love mentoring people, helping them find their confidence and creating an environment where everyone can grow.</p>
-      <p style="margin: 0">Outside of product design, I’m building a side project, where I facilitate peer-support groups for people living with epilepsy.</p>
+      <p style="margin: 0">Outside of product design, I’m building a side project called <span style="font-weight: 600">Mis palabras son tus palabras</span>, where I facilitate peer-support groups for people living with epilepsy.</p>
       <p style="margin: 0">I’m also a mum of two, a wife and an amateur stand-up comedian. Because I believe life is too interesting to take ourselves too seriously!</p>
       <p style="margin: 0; color: #5E554A">I’m a passionate, curious and pragmatic optimist. I love building things, bringing people together and helping others realise what they’re capable of.</p>
     </div>
@@ -142,19 +259,5 @@ html{scroll-behavior:smooth}
 
 </main>
 </div>
-<script>
-(function(){
-  if(!('IntersectionObserver' in window)||!Element.prototype.getAnimations)return;
-  var els=document.querySelectorAll('.rg,.nv,.cch,.sch,.db,.sbd');
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    var an=e.target.getAnimations({subtree:true});
-    if(e.isIntersecting){
-      if(!e.target._seen){e.target._seen=1;an.forEach(function(a){a.currentTime=0;});}
-      an.forEach(function(a){a.play();});
-    }else{an.forEach(function(a){a.pause();});}
-  });},{threshold:.4});
-  els.forEach(function(el){el.getAnimations({subtree:true}).forEach(function(a){a.pause();});io.observe(el);});
-})();
-</script>
 </body>
 </html>
